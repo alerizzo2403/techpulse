@@ -1,0 +1,31 @@
+name: Actualizar Noticias Diarias
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de noticias
+        run: python scripts/actualizar_noticias.py
+
+      - name: Guardar cambios si hay noticias nuevas
+        run: |
+          git config --local user.email "bot@techpulse.local"
+          git config --local user.name "TechPulse Bot"
+          git add noticias.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de noticias" && git push)
