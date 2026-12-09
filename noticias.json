@@ -1,0 +1,204 @@
+{
+  "ultima_actualizacion": "2026-12-09 23:20 UTC",
+  "total": 18,
+  "noticias": [
+    {
+      "id": 1399952447695127786,
+      "categoria": "Cripto",
+      "titulo": "La banca aún no tiene claro cómo afrontar la amenaza cuántica",
+      "resumen": "La transición ya tiene fecha para algunos bancos, pero otros ni siquiera saben cuándo comenzarán a prepararse. La nota La banca aún no tiene claro cómo afrontar la amenaza cuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/tecnologia/banca-no-tiene-claro-como-afrontar-amenaza-cuantica/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 22:55",
+      "timestamp": 1796856950
+    },
+    {
+      "id": 6899453713642794830,
+      "categoria": "Cripto",
+      "titulo": "SOL y ETH siguen bajo presión bajista pese al poco impacto del hackeo a Latitude",
+      "resumen": "El incidente provocó una reacción inicial en SOL, pero no alteró la tendencia de ninguna de las dos criptomonedas. La nota SOL y ETH siguen bajo presión bajista pese al poco impacto del hackeo a Latitude se publicó primero en CriptoNoticias - Noticias de...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/mercados/sol-eth-bajo-presion-bajista-hackeo-latitude/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 22:41",
+      "timestamp": 1796856060
+    },
+    {
+      "id": 2201911695407214685,
+      "categoria": "Cripto",
+      "titulo": "Las firmas poscuánticas devorarían el espacio de los bloques de Bitcoin, ¿cómo te afecta?",
+      "resumen": "Diez desarrolladores de BTC proponen firmas hasta 90 veces más grandes contra computadoras cuánticas, y la wallet decidiría cuánto pesa cada pago. La nota Las firmas poscuánticas devorarían el espacio de los bloques de Bitcoin, ¿cómo te afecta? se publicó...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/tecnologia/firmas-poscuanticas-devorarian-espacio-bloques-bitcoin-como-afecta/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 22:36",
+      "timestamp": 1796855787
+    },
+    {
+      "id": 6974033276479534195,
+      "categoria": "Cripto",
+      "titulo": "El riesgo cuántico ya moviliza a 80 empresas que buscan blindar sus criptomonedas",
+      "resumen": "La carrera por reforzar las redes ya comenzó, pero todavía hay una incógnita sobre el destino de las monedas vulnerables. La nota El riesgo cuántico ya moviliza a 80 empresas que buscan blindar sus criptomonedas se publicó primero en CriptoNoticias -...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/tecnologia/riesgo-cuantico-moviliza-83-empresas-criptomonedas/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 22:30",
+      "timestamp": 1796855407
+    },
+    {
+      "id": 4171738271060516558,
+      "categoria": "Cripto",
+      "titulo": "GameStop vs. Strategy: entre el HODL y el hype, vender BTC también es estratégico",
+      "resumen": "GameStop abandonó bitcoin con pérdidas, mientras Strategy sigue acumulando. ¿Cuál de estas compañías está gestionando mejor el riesgo de su inversión? La nota GameStop vs. Strategy: entre el HODL y el hype, vender BTC también es estratégico se publicó...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/opinion/gamestop-vs-strategy-hodl-hype-vender-estrategia/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 22:23",
+      "timestamp": 1796854987
+    },
+    {
+      "id": 1465213129211718231,
+      "categoria": "Cripto",
+      "titulo": "Pese a la promesa del BCV de estabilizar el dólar, USDT supera en 17% la tasa oficial",
+      "resumen": "Las compras navideñas debían impulsar la demanda de bolívares, pero el comportamiento del mercado plantea otro escenario. La nota Pese a la promesa del BCV de estabilizar el dólar, USDT supera en 17% la tasa oficial se publicó primero en CriptoNoticias -...",
+      "fuente": "criptonoticias.com",
+      "url_original": "https://www.criptonoticias.com/mercados/promesa-bcv-estabilizar-dolar-usdt/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 21:43",
+      "timestamp": 1796852604
+    },
+    {
+      "id": 4603079369673788466,
+      "categoria": "Hardware",
+      "titulo": "PlayStation Plus despide 2026 por todo lo alto con nueve nuevos juegos, entre ellos Astro Bot y Mass Effect",
+      "resumen": "Se acaba 2026, y PS Plus quiere despedirlo con una nueva ronda de juegos gratuitos para sus suscriptores, entre los que vemos varios interesantes. Serán 9, por lo que hay para todos los gustos y géneros. Llegarán a partir del día 15, por lo que quedan...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/noticias/juegos/playstation-plus-diciembre-2026-astro-bot-mass-effect/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 19:55",
+      "timestamp": 1796846114
+    },
+    {
+      "id": 8317421112097885837,
+      "categoria": "Software",
+      "titulo": "El dueño de un piso se libra de pagar una indemnización de 13.210,08 euros por filtraciones al vecino de abajo porque el inquilino no le...",
+      "resumen": "Los dos pisos pertenecían al mismo propietario y ambos estaban alquilados. Cuando se rompió un latiguillo de la instalación de agua del piso superior, la vivienda de abajo sufrió una inundación. Su inquilina demandó al dueño de los inmuebles, al que...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/actualidad/dueno-piso-se-libra-pagar-indemnizacion-13-210-08-euros-filtraciones-al-vecino-abajo-porque-inquilino-no-le-aviso-averia",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 20:00",
+      "timestamp": 1796842858
+    },
+    {
+      "id": 1193799489753673031,
+      "categoria": "Hardware",
+      "titulo": "El nuevo RollerCoaster Tycoon llega el 21 de enero por menos de 25 euros",
+      "resumen": "Si tienes cierta edad, recordarás este título con nostalgia, y es que RollerCoaster Tycoon fue uno de los primeros simuladores que pudimos probar, el cual obtuvo muy buenas críticas. Todo el que tenía un ordenador hace 2 décadas tenía el juego instalado en...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/noticias/juegos/nuevo-rollercoaster-tycoon-wonderworks-21-enero-25-euros/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 18:28",
+      "timestamp": 1796840912
+    },
+    {
+      "id": 7353473450409824582,
+      "categoria": "Software",
+      "titulo": "Marisol (51 años): «Después de 25 años en Madrid he vuelto a Isla Mayor, a la empresa de arroz que fundaron mis abuelos»",
+      "resumen": "En 1948 y 1961, los abuelos de Marisol Baixauli Borja llegaron desde Valencia a las marismas del Guadalquivir para dedicarse al cultivo del arroz. Allí creció su nieta, que recuerda cómo de pequeña jugaba a subirse a los montones de arroz que se dejaban...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/actualidad/marisol-51-anos-despues-25-anos-madrid-he-vuelto-a-isla-mayor-a-empresa-arroz-que-fundaron-mis-abuelos",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 18:30",
+      "timestamp": 1796837459
+    },
+    {
+      "id": 6007274992325027065,
+      "categoria": "Hardware",
+      "titulo": "No es bonito, pero funciona: un usuario reduce 36 grados la temperatura de su SSD con una peculiar solución",
+      "resumen": "La temperatura es el principal enemigo de cualquier componente de ordenador. Es por ello que los usuarios buscan cómo reducir unos cuantos grados de la manera más eficaz posible, aunque eso conlleve romper las reglas y medidas impuestas por los...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/noticias/componentes/reduce-temperatura-ssd-thermal-pad/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 17:00",
+      "timestamp": 1796835657
+    },
+    {
+      "id": 4841211617680788871,
+      "categoria": "Software",
+      "titulo": "Iker tiene 24 años y, mientras estudia Ingeniería Agrícola, ha abierto un bar en su pueblo: \"Los vecinos se han volcado y han estado...",
+      "resumen": "El 1 de julio, Iker Sánchez y su hermano Jaime firmaron el contrato del local en el que iban a montar su propio bar. Querían aprovechar el verano, cuando más gente hay en Belinchón (Cuenca), y el día 18 de ese mismo mes ya estaban atendiendo a los vecinos...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/actualidad/iker-tiene-24-anos-estudia-ingenieria-agricola-ha-abierto-bar-su-pueblo-vecinos-se-han-volcado-han-estado-alli-muchos-dias-nos-gusta-que-gente-tenga-lugar-al-que-ir",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 17:01",
+      "timestamp": 1796832061
+    },
+    {
+      "id": 216150483089588399,
+      "categoria": "Hardware",
+      "titulo": "DokeV vuelve: los creadores de Crimson Desert mostrarán su primer gameplay el día 16",
+      "resumen": "El primer tráiler de DokeV fue en 2019, y, desde entonces, poco más hemos podido conocer del juego y su desarrollo (el último tráiler en 2021). Hace tiempo hablábamos de que Pearl Abyss (la desarrolladora) ya estaba moviendo devs de Crimson Desert a DokeV,...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/noticias/juegos/dokev-vuelve-crimson-desert-primer-gameplay-dia-16/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 15:28",
+      "timestamp": 1796830131
+    },
+    {
+      "id": 5538430237402109925,
+      "categoria": "Software",
+      "titulo": "Maruja Torres, escritora: “Vivo como si fuera soltera, que es lo que soy. Como si fuera joven, que es lo que no soy. Y como si estuviera...",
+      "resumen": "Maruja Torres lleva décadas viajando por el mundo, primero como periodista y después también como escritora. Ha cubierto guerras, vivido en diferentes ciudades y conocido de cerca algunos de los conflictos que marcaron el siglo XX. Ahora, a sus 83 años,...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/actualidad/maruja-torres-escritora-vivo-como-fuera-soltera-que-que-soy-como-fuera-joven-que-que-no-soy-como-estuviera-alquiler-que-que-estoy",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 15:30",
+      "timestamp": 1796826658
+    },
+    {
+      "id": 2073714630490791458,
+      "categoria": "Hardware",
+      "titulo": "Nintendo Switch 2 esconde una tecnología propia que le permite alcanzar los 4K y 60 FPS sin necesidad de DLSS",
+      "resumen": "Aunque todos conocemos DLSS , no todos los equipos lo necesitan para ofrecer el mejor rendimiento, y es que consolas como l a Switch 2 tienen tecnología propia , la cual permite, como en este caso, llegar a los 60 FPS en 4K , de forma nativa gracias a la...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/noticias/equipos/nintendo-switch-2-tecnologia-propia-4k-60-fps-dlss/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 13:59",
+      "timestamp": 1796824770
+    },
+    {
+      "id": 1713517042938948983,
+      "categoria": "Software",
+      "titulo": "La Ley de Propiedad Horizontal lo confirma: si un vecino pone cuerdas del tendedero en el patio, puedes apelar al artículo 7.1",
+      "resumen": "Para tender la ropa en el patio podemos comprar un tendedero plegable o instalar unas cuerdas de una pared a otra. La segunda opción tiene un inconveniente: si las paredes pertenecen a la comunidad de propietarios, no podemos agujerearlas por nuestra...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-confirma-vecino-pone-cuerdas-tendedero-patio-puedes-apelar-al-articulo-7-1",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 14:01",
+      "timestamp": 1796821260
+    },
+    {
+      "id": 3804539314476264728,
+      "categoria": "Hardware",
+      "titulo": "Warhammer 40.000: Dawn of War IV, análisis de una guerra que se libra a cuatro bandas",
+      "resumen": "Conducir una horda de orkos a la batalla tiene su gracia, pero ¿qué pasa cuando te toca defender esa misma posición con el Adeptus Mechanicus? Warhammer 40.000: Dawn of War IV nos lleva de vuelta a Kronus para contarnos una guerra desde cuatro puntos de...",
+      "fuente": "hardzone.es",
+      "url_original": "https://hardzone.es/reviews/videojuegos/warhammer-40-000-dawn-of-war-iv/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 12:30",
+      "timestamp": 1796819444
+    },
+    {
+      "id": 365525276613554452,
+      "categoria": "Software",
+      "titulo": "Sócrates, filósofo griego: “Si consigues una buena pareja, serás feliz. Si consigues una mala, te convertirás en filósofo”",
+      "resumen": "Esta broma juega con dos posibles finales. En el primero, hablan de la felicidad que podemos encontrar en el matrimonio. En el segundo, se trata de una vocación inesperada. La frase atribuida a Sócrates es la siguiente: “Si consigues una buena pareja,...",
+      "fuente": "genbeta.com",
+      "url_original": "https://www.genbeta.com/protagonista/socrates-filosofo-griego-consigues-buena-pareja-seras-feliz-consigues-mala-te-convertiras-filosofo",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "fecha": "2026-12-09 12:30",
+      "timestamp": 1796815859
+    }
+  ]
+}
